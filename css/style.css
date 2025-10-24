@@ -1,0 +1,114 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Story+Script&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Emblema+One&family=Fugaz+One&family=Knewave&family=Roboto:ital,wght@0,100..900;1,100..900&family=Story+Script&display=swap');
+
+@font-face{
+    font-family: myFont;
+    src: url(../fonts/Lato-Bold.ttf);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins-regular";
+    box-sizing: border-box;
+    font-style: normal;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding: 30px;
+}
+
+.container>div {
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding-top: 10px;
+}
+
+.container>div h3{
+    font-family: myFont;
+}
+
+.container>div p{
+    font-family: "Story Script", sans-serif;
+}
+
+.container>div>div {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 20px 22px;
+    gap: 8px;
+}
+
+.container img {
+    display: block;
+    margin: 0 auto;
+    height: 200px;
+}
+
+.container>div>div>button {
+    border-width: 0;
+    padding: 8px 16px;
+    border-radius: 16px/50%;
+    background: #000;
+    color: #fff;
+    cursor: pointer;
+}
+
+
+.container>div>div>button:hover {
+    background-color: rgb(37, 238, 211);
+    color: #000;
+    font-weight: 600;
+}
+
+
+@media screen and (max-width: 768px) {
+    .container {
+        grid-template-columns: repeat(1, 1fr);
+        padding: 17px;
+        gap: 16px;
+    }
+
+    .container > div >div{
+        padding: 15px;
+        gap: 10;
+        background-color: antiquewhite;
+    }
+}
+
+@media screen and (min-width: 768px) and (max-width: 1020px) {
+    .container {
+        grid-template-columns: repeat(2, 1fr);
+        padding: 20px;
+        gap: 19px;
+    }
+
+    .container > div >div{
+        padding: 18px;
+        gap: 13;
+        background-color:rgb(242, 183, 250)
+    }
+}
+
+@media screen and (min-width: 1020px) {
+    .container {
+        grid-template-columns: repeat(4, 1fr);
+        padding: 23px;
+        gap: 21px;
+    }
+
+    .container > div >div{
+        padding: 21px;
+        gap: 16;
+        background-color:aquamarine
+    }
+}
